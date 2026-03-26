@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+*.pkl
+
+# Dataset
+*.csv
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
